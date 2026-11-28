@@ -1,6 +1,10 @@
 
+* {
+    box-sizing: border-box;
+}
+
 body {
-    background-color: #0f172a;
+    background: #0f172a;
     color: #f8fafc;
     font-family: Arial, sans-serif;
     max-width: 800px;
@@ -19,8 +23,52 @@ p {
     text-align: center;
 }
 
-h2 {
-    margin-top: 40px;
+.stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+    margin: 35px 0 20px;
+}
+
+.stat {
+    background: #1e293b;
+    padding: 18px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.stat h2 {
+    color: #38bdf8;
+}
+
+progress {
+    width: 100%;
+    accent-color: #38bdf8;
+}
+
+form {
+    display: flex;
+    gap: 10px;
+}
+
+input {
+    flex: 1;
+    min-width: 0;
+    background: #1e293b;
+    color: white;
+    border: 1px solid #475569;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+button {
+    background: #38bdf8;
+    color: #0f172a;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
 }
 
 ul {
@@ -29,9 +77,33 @@ ul {
 }
 
 li {
-    background-color: #1e293b;
-    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: #1e293b;
+    padding: 16px;
     margin-bottom: 12px;
     border-radius: 10px;
     border-left: 4px solid #38bdf8;
+}
+
+li span {
+    flex: 1;
+    overflow-wrap: anywhere;
+}
+
+.done span {
+    text-decoration: line-through;
+    opacity: 0.5;
+}
+
+.delete {
+    background: #ef4444;
+    color: white;
+}
+
+@media (max-width: 480px) {
+    .stats {
+        grid-template-columns: 1fr;
+    }
 }
