@@ -3,22 +3,47 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Zen Workspace</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <h1>Zen Workspace</h1>
-
     <p>Your personal development dashboard.</p>
+
+    <div class="stats">
+        <div class="stat">
+            Total Goals
+            <h2 id="total">0</h2>
+        </div>
+
+        <div class="stat">
+            Completed
+            <h2 id="completed">0</h2>
+        </div>
+
+        <div class="stat">
+            Progress
+            <h2 id="progress">0%</h2>
+        </div>
+    </div>
+
+    <progress id="progressBar" value="0" max="100"></progress>
 
     <h2>My Goals</h2>
 
-    <ul>
-        <li>Educational Growth</li>
-        <li>Income Generation</li>
-        <li>Personal Development</li>
-    </ul>
-<script src="script.js"></script>
+    <form id="goalForm">
+        <input id="goalInput"
+               aria-label="New goal"
+               placeholder="Enter a new goal"
+               required>
+        <button type="submit">Add Goal</button>
+    </form>
+
+    <ul id="goalList"></ul>
+
+    <script src="script.js"></script>
+
 </body>
 </html>
