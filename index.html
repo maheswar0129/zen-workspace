@@ -43,6 +43,35 @@
 
     <ul id="goalList"></ul>
 
+<section class="task-section">
+    <h2>Daily Task Manager</h2>
+
+    <label for="taskDate">Date</label>
+    <input type="date" id="taskDate">
+
+    <p id="taskStats">0 of 0 completed</p>
+
+    <progress id="taskProgress"
+              value="0" max="100"></progress>
+
+    <form id="taskForm">
+        <input id="taskInput"
+               aria-label="New task"
+               placeholder="Enter a daily task"
+               required>
+
+        <select id="taskPriority" aria-label="Priority">
+            <option value="High">High</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="Low">Low</option>
+        </select>
+
+        <button type="submit">Add Task</button>
+    </form>
+
+    <ul id="taskList"></ul>
+</section>
+
     <script src="script.js"></script>
 
 </body>
