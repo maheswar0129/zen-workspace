@@ -107,3 +107,38 @@ li span {
         grid-template-columns: 1fr;
     }
 }
+
+.task-section {
+    margin-top: 50px;
+    padding-top: 20px;
+    border-top: 1px solid #334155;
+}
+
+#taskForm {
+    margin-top: 20px;
+    flex-wrap: wrap;
+}
+
+#taskPriority {
+    background: #1e293b;
+    color: white;
+    padding: 12px;
+    border: 1px solid #475569;
+    border-radius: 8px;
+}
+
+.priority-high {
+    color: #f87171;
+}
+
+.priority-medium {
+    color: #fbbf24;
+}
+
+.priority-low {
+    color: #4ade80;
+}
+
+#taskList li {
+    flex-wrap: wrap;
+}
